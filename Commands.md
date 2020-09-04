@@ -1,6 +1,9 @@
 ![](https://www.spigotmc.org/attachments/displayshops-png.550592/)
 # Commands
 
+### /shophelp
+* Lists all the commands for DisplayShopAddon
+
 ### /linkshop (1-5) (Shop-ID)
 * Look at the chest you want to link
 * (1-5) The number of the link you have set. 
