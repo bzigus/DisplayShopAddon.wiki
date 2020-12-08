@@ -12,12 +12,20 @@
     Help:
       Enabled: true
 ### lang.yml
-    LinkShop:
-      incorrectID: "&4That is not a proper ID"
-      notChest: "&4The block you are looking at is not a chest or hopper"
-      incorrectUsage: "&4Incorrect Usage: /linkshop (1-5) (ShopID)"
-      success: "&aSuccessfully linked"
-    UnlinkShop:
-      incorrectUsage: "&4Incorrect Usage: /linkshop (1-5) (ShopID)"
-      success: "&aSuccessfully unlinked"
+Commands:
+  LinkShop:
+    incorrectID: "&4That is not a proper ID"
+    notChest: "&4The block you are looking at is not a chest or hopper"
+    incorrectUsage: "&4Incorrect Usage: /dsa link (1-5) (ShopID)"
+    success: "&aSuccessfully linked"
+  UnlinkShop:
+    incorrectUsage: "&4Incorrect Usage: /dsa unlink (1-5) (ShopID)"
+    success: "&aSuccessfully unlinked"
+  BaseCommand:
+    incorrectUsage: "&4Incorrect Usage: Do /dsa help for more help"
+    incorrectUsage1: "&3Incorrect Usage: Do /dsa help for more help"
+
+
+
+
 
